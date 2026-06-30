@@ -1,0 +1,65 @@
+{
+  "model_name": "Logistic Regression",
+  "best_params": {
+    "C": 1.0,
+    "max_iter": 500,
+    "solver": "lbfgs"
+  },
+  "test_accuracy": 0.933333,
+  "cv_mean_accuracy": 0.96558,
+  "cv_std": 0.050647,
+  "f1_score_weighted": 0.933333,
+  "precision_weighted": 0.933333,
+  "recall_weighted": 0.933333,
+  "classification_report": {
+    "setosa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "versicolor": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "virginica": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "accuracy": 0.9333333333333333,
+    "macro avg": {
+      "precision": 0.9333333333333332,
+      "recall": 0.9333333333333332,
+      "f1-score": 0.9333333333333332,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9333333333333333,
+      "support": 30.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "timestamp": "2026-06-30T00:35:36.078662"
+}

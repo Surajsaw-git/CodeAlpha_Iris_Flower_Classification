@@ -1,0 +1,9 @@
+{
+  "model": "Random Forest",
+  "features": {
+    "sepal_length_cm": 0.114842,
+    "sepal_width_cm": 0.028985,
+    "petal_length_cm": 0.416405,
+    "petal_width_cm": 0.439768
+  }
+}
